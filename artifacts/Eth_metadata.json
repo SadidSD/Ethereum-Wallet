@@ -1,0 +1,45 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"EthWallet.sol": "Eth"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"EthWallet.sol": {
+			"keccak256": "0xc2ba853379e882f23e76a239d61fcc2c8f97e9f588ac1718e37c5dac0c313254",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://cccd7b44e73706356cddd5bd92fee7f8ecd5e72c8e5bb132290feabf11df3d00",
+				"dweb:/ipfs/QmaGr5CtKD2ig8VRctP3nGSrrbxBoYxGKCUvjamtQSW9mR"
+			]
+		}
+	},
+	"version": 1
+}
